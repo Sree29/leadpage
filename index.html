@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cognetz | Custom Software Development</title>
+<!-- Favicon for browsers -->
+<link rel="icon" type="image/png" sizes="32x32" href="img/logo1.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/logo1.png">
+
+<!-- Apple Touch Icon for iOS -->
+<link rel="apple-touch-icon" sizes="180x180" href="img/logo1.png">
+
+<style>
+:root {
+    --brand-blue: #4f6cf5;        /* Logo blue */
+    --brand-blue-dark: #0f1b3d;   /* Deep navy */
+    --brand-cyan: #0ea5e9;        /* Accent */
+    --text-light: #eaf1ff;
+}
+
+/* ---------- GLOBAL ---------- */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: var(--text-light);
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(79,108,245,0.35), transparent 45%),
+        radial-gradient(circle at 85% 0%, rgba(14,165,233,0.35), transparent 45%),
+        linear-gradient(180deg, #020617, #020617);
+}
+
+/* ---------- HEADER ---------- */
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.5rem 3rem;
+}
+
+.logo {
+    height: 42px;
+}
+
+.header-btn {
+    padding: 0.7rem 1.4rem;
+    border-radius: 999px;
+    border: none;
+    background: linear-gradient(135deg, var(--brand-blue), var(--brand-cyan));
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 4rem;
+    padding: 4rem 3rem;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
+}
+
+.hero p {
+    font-size: 1.05rem;
+    color: #c7dbff;
+    max-width: 520px;
+}
+
+.hero ul {
+    margin-top: 2rem;
+    padding-left: 0;
+    list-style: none;
+}
+
+.hero ul li {
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+}
+
+.hero ul li::before {
+    content: "✓";
+    color: var(--brand-cyan);
+    margin-right: 10px;
+}
+
+/* ---------- FORM CARD ---------- */
+.form-card {
+    background: rgba(79,108,245,0.08);
+    backdrop-filter: blur(22px);
+    border-radius: 26px;
+    padding: 2.5rem;
+    border: 1px solid rgba(79,108,245,0.25);
+    box-shadow: 0 40px 90px rgba(0,0,0,0.55);
+}
+
+.form-card h2 {
+    margin-top: 0;
+    font-size: 1.6rem;
+}
+
+.form-card p {
+    font-size: 0.9rem;
+    color: #cfe2ff;
+    margin-bottom: 2rem;
+}
+
+/* ---------- FORM ---------- */
+.form-group {
+    margin-bottom: 1.2rem;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border-radius: 14px;
+    border: 1px solid rgba(79,108,245,0.35);
+    background: rgba(255,255,255,0.12);
+    color: #fff;
+    outline: none;
+    font-size: 0.9rem;
+} 
+
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+    color: #b6ccff;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+    border-color: var(--brand-cyan);
+    box-shadow: 0 0 0 1px var(--brand-cyan);
+}
+.form-select option {
+    background: #0f1b3d; /* dark background for options */
+    color: #fff; /* white text */
+}
+/* ---------- BUTTON ---------- */
+.submit-btn {
+    width: 100%;
+    margin-top: 1rem;
+    padding: 1rem;
+    border-radius: 18px;
+    border: none;
+    background: linear-gradient(135deg, var(--brand-blue), var(--brand-cyan));
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 50px rgba(79,108,245,0.45);
+}
+
+/* ---------- TRUST TEXT ---------- */
+.trust-text {
+    font-size: 0.8rem;
+    color: #cfe2ff;
+    margin-top: 0.5rem;
+    text-align: center;
+}
+
+/* ---------- MOBILE ---------- */
+@media (max-width: 900px) {
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 2.5rem 1.5rem;
+    }
+
+    .hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .header {
+        padding: 1.2rem 1.5rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <img src="img/logo.png" class="logo" alt="Cognetz Logo">
+    <!-- <button class="header-btn">Get Proposal</button> -->
+</header>
+
+<section class="hero">
+    <!-- LEFT CONTENT -->
+    <div>
+        <h1>Custom Software Solutions That Scale Your Business</h1>
+        <p>
+            We build high-performance web & mobile applications for startups,
+            enterprises, and fast-growing businesses.
+        </p>
+
+        <ul>
+            <li>Web & Mobile App Development</li>
+            <li>Custom Software & SaaS Platforms</li>
+            <li>UI/UX Design & System Architecture</li>
+            <li>Dedicated Development Teams</li>
+        </ul>
+    </div>
+
+    <!-- RIGHT FORM -->
+    <div class="form-card">
+        <h2>Request a Free Consultation</h2>
+        <p>Tell us about your project — our experts will respond within 24 hours.</p>
+
+        <form>
+            <div class="form-group">
+                <input type="text" class="form-input" placeholder="Full Name" required>
+            </div>
+
+            <div class="form-group">
+                <input type="email" class="form-input" placeholder="Email Address" required>
+            </div>
+
+            <div class="form-group">
+                <input type="tel" class="form-input" placeholder="Phone / WhatsApp">
+            </div>
+
+            <div class="form-group">
+                <input type="text" class="form-input" placeholder="Company Name (Optional)">
+            </div>
+
+            <div class="form-group">
+                <select class="form-select">
+                    <option>Web Development</option>
+                    <option>Mobile App Development</option>
+                    <option>UI / UX Design</option>
+                    <option>Custom Software</option>
+                    <option>Consultation</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <select class="form-select">
+                    <option>Project Budget (Optional)</option>
+                    <option>Below ₹1,00,000</option>
+                    <option>₹1,00,000 – ₹5,00,000</option>
+                    <option>₹5,00,000 – ₹10,00,000</option>
+                    <option>Above ₹10,00,000</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <textarea class="form-textarea" rows="4" placeholder="Briefly describe your project"></textarea>
+            </div>
+
+            <button class="submit-btn">Get Free Consultation</button>
+            <p class="trust-text">✔ 100% Confidential & Free Technical Advice</p>
+        </form>
+    </div>
+</section>
+
+</body>
+</html>
